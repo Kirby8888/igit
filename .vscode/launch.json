@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter Web (Chrome)",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "chrome",
+      "program": "flutter_app/lib/main.dart",
+      "toolArgs": [
+        "--dart-define=GOOGLE_CLIENT_ID=81574374091-a7rtmg5dc8364q7fom835nhdufv92g98.apps.googleusercontent.com"
+      ]
+    },
+    {
+      "name": "Flutter Patient App",
+      "request": "launch",
+      "type": "dart",
+      "program": "flutter_app/lib/main.dart"
+    },
+    {
+      "name": "Flutter Doctor App",
+      "request": "launch",
+      "type": "dart",
+      "program": "flutter_app/lib/main_doctor.dart"
+    }
+  ]
+}
